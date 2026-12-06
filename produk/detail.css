@@ -1,4 +1,4 @@
-﻿
+
 
     :root {
 
@@ -608,180 +608,6 @@
 
     }
 
-    /* Styling Menu Cepat HP (Pasti Muncul) */
-
-.mobile-quick-menu {
-
-  display: none; /* Sembunyi di Laptop */
-
-}
-
-
-
-@media (max-width: 768px) {
-
-  .mobile-quick-menu {
-
-    display: block !important;
-
-    position: fixed !important;
-
-    bottom: 25px !important;
-
-    left: 20px !important;
-
-    z-index: 99999 !important;
-
-  }
-
-
-
-  .menu-dropdown {
-
-    position: relative;
-
-  }
-
-
-
-  /* Tombol Utama Hitam Melayang */
-
-  .menu-summary-btn {
-
-    background: #0f172a !important;
-
-    color: #ffffff !important;
-
-    padding: 12px 20px !important;
-
-    border-radius: 50px !important;
-
-    font-weight: 700 !important;
-
-    font-size: 0.9rem !important;
-
-    display: flex !important;
-
-    align-items: center !important;
-
-    gap: 8px !important;
-
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3) !important;
-
-    cursor: pointer !important;
-
-    list-style: none !important;
-
-    user-select: none !important;
-
-  }
-
-
-
-  .menu-summary-btn::-webkit-details-marker {
-
-    display: none !important; /* Hapus panah bawaan browser */
-
-  }
-
-
-
-  /* Kotak Pop-up Pilihan Menu */
-
-  .menu-popup-box {
-
-    position: absolute !important;
-
-    bottom: 55px !important;
-
-    left: 0 !important;
-
-    background: #ffffff !important;
-
-    border: 1px solid #e2e8f0 !important;
-
-    border-radius: 16px !important;
-
-    width: 250px !important;
-
-    padding: 14px !important;
-
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
-
-    display: flex !important;
-
-    flex-direction: column !important;
-
-    gap: 8px !important;
-
-  }
-
-
-
-  .menu-popup-title {
-
-    font-weight: 800;
-
-    font-size: 0.85rem;
-
-    color: #0f172a;
-
-    padding-bottom: 6px;
-
-    border-bottom: 1px solid #e2e8f0;
-
-    margin-bottom: 4px;
-
-  }
-
-
-
-  .menu-popup-box a {
-
-    padding: 10px 12px !important;
-
-    background: #f8fafc !important;
-
-    color: #334155 !important;
-
-    border-radius: 10px !important;
-
-    font-size: 0.85rem !important;
-
-    font-weight: 600 !important;
-
-    text-decoration: none !important;
-
-    display: block !important;
-
-  }
-
-
-
-  .menu-popup-box a:active {
-
-    background: #e0f2fe !important;
-
-    color: #0284c7 !important;
-
-  }
-
-
-
-  .wa-popup-link {
-
-    background: #ecfdf5 !important;
-
-    color: #047857 !important;
-
-    text-align: center !important;
-
-    font-weight: 700 !important;
-
-  }
-
-}
-
 /* ==========================================
 
    1. HEADER / NAVBAR UTAMA (DIPERBESAR)
@@ -956,11 +782,7 @@ header {
 
   /* 2. Sesuaikan tinggi header khusus HP */
 
-  header {
-
-    height: 75px !important; 
-
-  }
+  
 
 
 
@@ -1080,11 +902,7 @@ header {
 
 
 
-  header {
-
-    height: 70px !important;
-
-  }
+  
 
 
 
@@ -1194,7 +1012,6 @@ img{max-width:100%}
  .product-img-wrap{height:220px}
  .profile-stats{gap:16px}
  .whatsapp-popup{right:14px;bottom:14px;padding:12px 15px;font-size:.85rem}
- .mobile-quick-menu{bottom:14px!important;left:14px!important}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
@@ -1450,14 +1267,12 @@ img{max-width:100%}
   .product-info { padding: 20px; }
 }
 
-.nav-dropdown{position:relative}.nav-dropdown>a{white-space:nowrap}.dropdown-menu{display:none;position:absolute;top:100%;left:0;min-width:210px;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:8px;box-shadow:0 12px 30px rgba(11,31,51,.12);list-style:none}.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}.dropdown-menu li{margin:0}.dropdown-menu a{display:block;padding:9px 12px;border-radius:7px}.dropdown-menu a:hover{background:#eef3f8}.breadcrumb{font-size:.9rem;margin:20px 0 8px}.breadcrumb ol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.breadcrumb li+li::before{content:"/";margin-right:8px;color:#94a3b8}.breadcrumb a{color:#0878b9}.menu-summary-btn{list-style:none}.menu-summary-btn::-webkit-details-marker{display:none}
+.nav-dropdown{position:relative}.nav-dropdown>a{white-space:nowrap}.dropdown-menu{display:none;position:absolute;top:100%;left:0;min-width:210px;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:8px;box-shadow:0 12px 30px rgba(11,31,51,.12);list-style:none}.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}.dropdown-menu li{margin:0}.dropdown-menu a{display:block;padding:9px 12px;border-radius:7px}.dropdown-menu a:hover{background:#eef3f8}.breadcrumb{font-size:.9rem;margin:20px 0 8px}.breadcrumb ol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.breadcrumb li+li::before{content:"/";margin-right:8px;color:#94a3b8}.breadcrumb a{color:#0878b9}
 
 html{scroll-padding-top:105px}
 [id^="pintu-"],[id^="jendela-"]{scroll-margin-top:105px}
 .product-card-link{display:block;color:inherit;text-decoration:none;cursor:pointer}
 .product-card-link:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
-.mobile-product-menu>summary{padding:10px 12px;background:#f8fafc;color:#334155;border-radius:10px;font-size:.85rem;font-weight:700;cursor:pointer;list-style:none}
-.mobile-product-menu>summary::-webkit-details-marker{display:none}
 
 .detail-copy>p{max-width:900px;margin:0 auto 18px}
 .detail-table-wrap{max-width:100%;margin:28px auto 0;overflow-x:auto;border:1px solid var(--slate-200);border-radius:12px;background:var(--white)}
@@ -1478,8 +1293,7 @@ html{scroll-padding-top:105px}
 .faq-item>summary{cursor:pointer;list-style:disclosure-closed;font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:700;color:var(--slate-900)}
 .faq-item[open]>summary{list-style:disclosure-open;margin-bottom:10px}
 .faq-item>summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
-.nav-links .nav-dropdown.is-current>a,.nav-links .dropdown-menu a[aria-current="location"],.mobile-product-menu>a[aria-current="location"]{color:var(--primary-dark);font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
-.mobile-product-menu.is-current>summary{border-left:3px solid var(--primary);color:var(--primary-dark)}
+.nav-links .nav-dropdown.is-current>a,.nav-links .dropdown-menu a[aria-current="location"]{color:var(--primary-dark);font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .nav-wrapper{position:relative}
 .site-navigation{display:flex;align-items:center}
 .nav-links{display:flex!important;align-items:center;gap:clamp(10px,1.35vw,22px);list-style:none;margin:0;padding:0}
